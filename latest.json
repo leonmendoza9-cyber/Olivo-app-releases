@@ -1,11 +1,11 @@
 {
-  "version": "1.2.7",
-  "pub_date": "2026-11-11T19:49:05Z",
-  "platforms": {
-    "windows-x86_64": {
-      "url": "https://github.com/leonmendoza9-cyber/Olivo-app-releases/releases/download/v1.2.7/Banco.de.Germoplasma-INIA_1.2.7_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUckQrUGhBWkJwaFRPR1FlWmtXM2x5WDA2a0ZmaEpXbWVrUlEzT1ArWnFpMkZ1QVRiRlE3ZWwxNnVKZmN2aUhUUmNHVVpNUkVubU9lVjM2ZldTdXA2LzlteTJZV0RpR1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0NDI2NTQ1CWZpbGU6QmFuY28gZGUgR2VybW9wbGFzbWEtSU5JQV8xLjIuN194NjQtc2V0dXAuZXhlCk9QYXJBUm90WHdlNGJrZ3JRdy9FNFE2bytOdGphYVJnRFRNbW5MZElQS2xDZG04eVVOM2FTa0c3ZjM1Ym9LbVRNNjZKTDFxRE94NWNpTmNFNjBQdUJnPT0K"
-    }
-  },
-  "notes": "Diez muestras por página en Fruto, Carozo y Hoja; controles arriba y abajo; navegación visual con flechas; aviso Guardado integrado. Captura HID de mensajes completos y avance de PRINT exclusivamente entre pesos. Sin migración de evaluaciones."
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUckQrUGhBWkJwaGNlVHA1RzgwTWgzV1JoVUgxR1BLM3VGOEVpaFpYTy9uQTZTeCt6R1FJa25oN1U1bVhqeUc2TVRPQlh2dWxZK1Bjd2x4UE1kaDQ5dEZuQ3JMK0p2ZWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjM4NDgzCWZpbGU6QmFuY28gZGUgR2VybW9wbGFzbWEtSU5JQV8xLjIuOF94NjQtc2V0dXAuZXhlCnNZd3ZHZkducWNkeWNwRGVBUGoyV2ZqdXA1UC9OeWNZZVZ4VlgyQStwa1dNajBFeEhLTjFia3RsdGlCT2RSd0hhNTdlUHR5QmFDWGloUmFid1QrNEN3PT0K",
+                                             "url":  "https://github.com/leonmendoza9-cyber/Olivo-app-releases/releases/download/v1.2.8/Banco.de.Germoplasma-INIA_1.2.8_x64-setup.exe"
+                                         }
+                  },
+    "pub_date":  "2026-12-02T19:08:03Z",
+    "version":  "1.2.8",
+    "notes":  "Intercambio PC/tablet por USB desde Registro de informacion, seleccion de modulos y respaldo antes de importar. Etiqueta de version sincronizada con escritorio. Requiere depuracion USB autorizada, Android Platform Tools en PC y un APK compatible con el puente USB. Sin migracion ni eliminacion de evaluaciones."
 }
