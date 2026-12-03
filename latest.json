@@ -1,11 +1,11 @@
 {
-  "version": "1.2.10",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUckQrUGhBWkJwaGVRc1lscTVlUDF6ZHFVQkdyQ0JwSlFNSFRiVjVNeUphSTVuS25aYUtpbEI3ajlpT2t3OTVGTG82QXlpRjQyWUkvSW1tYndEdHZJNFZRWG1UcVhEVndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA3NDAwCWZpbGU6QmFuY28gZGUgR2VybW9wbGFzbWEtSU5JQV8xLjIuMTBfeDY0LXNldHVwLmV4ZQpGL1JSVEhZY2NxUGlIQWMrQXE2eVRkemFuOWhVdzJua0NwTlE1Vm1LRDF2YnRndW00UTFLTkpxRVdXUGhadWVnZWNzRVhFSFNZZFVTenpBUFRXTHZEUT09Cg==",
-      "url": "https://github.com/leonmendoza9-cyber/Olivo-app-releases/releases/download/v1.2.10/Banco.de.Germoplasma-INIA_1.2.10_x64-setup.exe"
+      "url": "https://github.com/leonmendoza9-cyber/Olivo-app-releases/releases/download/v1.2.11/Banco.de.Germoplasma-INIA_1.2.11_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUckQrUGhBWkJwaFdlbUpURkZWRlFRMHBWeFk5YUNwb2haT0tRaE1kNzVPUWhIYWdhc2pnL21sZ3gwcG5ZbEJNVzk0aHlkNFJKd3pPRFd5VDQ2WXZEazJlWnZITGNJeVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzI1OTkzCWZpbGU6QmFuY28gZGUgR2VybW9wbGFzbWEtSU5JQV8xLjIuMTFfeDY0LXNldHVwLmV4ZQpxRW9ZTm15aGdrNVJFMnVqQmJaSTc5dEhhc1VUNFk4ZEY1SDdOZGxtNFBKUHlSYU9WYlpMT1krYzVFQU5BK0tSRHlicEw0ckpOZlE3eWlWZVVWWUtBdz09Cg=="
     }
   },
-  "pub_date": "2026-12-03T14:16:40Z",
-  "notes": "Navegacion en evaluaciones finalizadas sin guardar ni alterar datos para usuarios no master. Apertura en el panel principal; ubicacion conservada solo mientras SAPHI permanece abierto. Sin migracion de datos."
+  "notes": "Reporte de campana por accesion, clon y modulo con Excel dashboard. Estados Pendiente, Guardado y Finalizado en el menu. Transferencia de descriptores omitidos por campana, rojos y bloqueados sin impedir finalizar. Sin migracion de datos.",
+  "pub_date": "2026-12-03T19:26:34Z",
+  "version": "1.2.11"
 }
