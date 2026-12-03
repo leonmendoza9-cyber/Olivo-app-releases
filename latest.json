@@ -1,11 +1,11 @@
 {
-    "platforms":  {
-                      "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUckQrUGhBWkJwaGNlVHA1RzgwTWgzV1JoVUgxR1BLM3VGOEVpaFpYTy9uQTZTeCt6R1FJa25oN1U1bVhqeUc2TVRPQlh2dWxZK1Bjd2x4UE1kaDQ5dEZuQ3JMK0p2ZWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjM4NDgzCWZpbGU6QmFuY28gZGUgR2VybW9wbGFzbWEtSU5JQV8xLjIuOF94NjQtc2V0dXAuZXhlCnNZd3ZHZkducWNkeWNwRGVBUGoyV2ZqdXA1UC9OeWNZZVZ4VlgyQStwa1dNajBFeEhLTjFia3RsdGlCT2RSd0hhNTdlUHR5QmFDWGloUmFid1QrNEN3PT0K",
-                                             "url":  "https://github.com/leonmendoza9-cyber/Olivo-app-releases/releases/download/v1.2.8/Banco.de.Germoplasma-INIA_1.2.8_x64-setup.exe"
-                                         }
-                  },
-    "pub_date":  "2026-12-02T19:08:03Z",
-    "version":  "1.2.8",
-    "notes":  "Intercambio PC/tablet por USB desde Registro de informacion, seleccion de modulos y respaldo antes de importar. Etiqueta de version sincronizada con escritorio. Requiere depuracion USB autorizada, Android Platform Tools en PC y un APK compatible con el puente USB. Sin migracion ni eliminacion de evaluaciones."
+  "version": "1.2.9",
+  "notes": "Respaldo completo desde disco; comparacion de bases con prioridad de evaluaciones finalizadas; estados pendientes y guardados segun datos; analisis de atipicos por clon. Sin restauracion ni migracion automatica de evaluaciones.",
+  "pub_date": "2026-12-03T03:58:29Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUckQrUGhBWkJwaGY5V3N4NVJuWUxxRFFHWHFrdjBLdWR5YUVueCthUjk1UVJnbWJzU0VJYVpqaUZVN1M2NlZzMS9xRWZqMXRJcjRKZmc4dXdPaWJna2FJRis0MGErNGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjcwMzA5CWZpbGU6QmFuY28gZGUgR2VybW9wbGFzbWEtSU5JQV8xLjIuOV94NjQtc2V0dXAuZXhlCmYvVCtCdEZMdTBtWCtwdGNHdHVPQ1BKbVl0QnBISVlQTDk1UjU0dmlDcXd6bnFSVTZGenA1TzdyWVk4dkxBZFZxOXl4cE0wak5taG1Nem9rMFhPekJ3PT0K",
+      "url": "https://github.com/leonmendoza9-cyber/Olivo-app-releases/releases/download/v1.2.9/Banco.de.Germoplasma-INIA_1.2.9_x64-setup.exe"
+    }
+  }
 }
