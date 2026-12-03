@@ -1,11 +1,11 @@
 {
-  "version": "1.2.9",
-  "notes": "Respaldo completo desde disco; comparacion de bases con prioridad de evaluaciones finalizadas; estados pendientes y guardados segun datos; analisis de atipicos por clon. Sin restauracion ni migracion automatica de evaluaciones.",
-  "pub_date": "2026-12-03T03:58:29Z",
+  "version": "1.2.10",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUckQrUGhBWkJwaGY5V3N4NVJuWUxxRFFHWHFrdjBLdWR5YUVueCthUjk1UVJnbWJzU0VJYVpqaUZVN1M2NlZzMS9xRWZqMXRJcjRKZmc4dXdPaWJna2FJRis0MGErNGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjcwMzA5CWZpbGU6QmFuY28gZGUgR2VybW9wbGFzbWEtSU5JQV8xLjIuOV94NjQtc2V0dXAuZXhlCmYvVCtCdEZMdTBtWCtwdGNHdHVPQ1BKbVl0QnBISVlQTDk1UjU0dmlDcXd6bnFSVTZGenA1TzdyWVk4dkxBZFZxOXl4cE0wak5taG1Nem9rMFhPekJ3PT0K",
-      "url": "https://github.com/leonmendoza9-cyber/Olivo-app-releases/releases/download/v1.2.9/Banco.de.Germoplasma-INIA_1.2.9_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUckQrUGhBWkJwaGVRc1lscTVlUDF6ZHFVQkdyQ0JwSlFNSFRiVjVNeUphSTVuS25aYUtpbEI3ajlpT2t3OTVGTG82QXlpRjQyWUkvSW1tYndEdHZJNFZRWG1UcVhEVndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA3NDAwCWZpbGU6QmFuY28gZGUgR2VybW9wbGFzbWEtSU5JQV8xLjIuMTBfeDY0LXNldHVwLmV4ZQpGL1JSVEhZY2NxUGlIQWMrQXE2eVRkemFuOWhVdzJua0NwTlE1Vm1LRDF2YnRndW00UTFLTkpxRVdXUGhadWVnZWNzRVhFSFNZZFVTenpBUFRXTHZEUT09Cg==",
+      "url": "https://github.com/leonmendoza9-cyber/Olivo-app-releases/releases/download/v1.2.10/Banco.de.Germoplasma-INIA_1.2.10_x64-setup.exe"
     }
-  }
+  },
+  "pub_date": "2026-12-03T14:16:40Z",
+  "notes": "Navegacion en evaluaciones finalizadas sin guardar ni alterar datos para usuarios no master. Apertura en el panel principal; ubicacion conservada solo mientras SAPHI permanece abierto. Sin migracion de datos."
 }
