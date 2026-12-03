@@ -1,11 +1,11 @@
 {
-  "pub_date": "2026-12-03T19:31:09Z",
-  "version": "1.2.12",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUckQrUGhBWkJwaGZXVXBYaGcySzVWUkhxdlJncW5uNStwUEU1bDhncUpRSVoyMnU2TXFodHdYUTVCSTQ5b3drM2QyOXU0ZitHY2dtTURZTDFOVC9zcXRJKzViWUErWVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzI2MjY4CWZpbGU6QmFuY28gZGUgR2VybW9wbGFzbWEtSU5JQV8xLjIuMTJfeDY0LXNldHVwLmV4ZQorT3A0NW81NkhiZDYrTkl6TTk1bHhZS2VxL05IZDh6Y1F6ZXQ4M09Ua0xJNFcvTkgzTVBFSGo4T1BkT1NyaUVXU0N1MTRJMTdCTEdRcHFPWWQrNnNCQT09Cg==",
-      "url": "https://github.com/leonmendoza9-cyber/Olivo-app-releases/releases/download/v1.2.12/Banco.de.Germoplasma-INIA_1.2.12_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUckQrUGhBWkJwaFhVKzRCcGhWRmZrRVZ2Z1BhOHBFSDdSM2Q0V0JlVkZYeUZUZFY4dWg0YmNjRUVBV3Zyc2FyRVBNZVBjZCtXWHN2UjIvMlRlQ1hJb0Fkc0ZMYmYyY2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzI4NTk0CWZpbGU6QmFuY28gZGUgR2VybW9wbGFzbWEtSU5JQV8xLjIuMTNfeDY0LXNldHVwLmV4ZQpTRm81TVYvbXRXZjVsSnFEY2ZNOSt1N0IydnJ1aE14c3d6MUM1NUNIYzNNTWZMbWNsczVqTC9lZzk0ZnNQbWhrVnRBQU9oNCtDcVZzK0hIdkN3em1CZz09Cg==",
+      "url": "https://github.com/leonmendoza9-cyber/Olivo-app-releases/releases/download/v1.2.13/Banco.de.Germoplasma-INIA_1.2.13_x64-setup.exe"
     }
   },
-  "notes": "Reporte con filtro por accesion y estado, resumen y Excel filtrados. Estilo SAPHI, controles separados y estados por modulo. Incluye intercambio de descriptores omitidos por campana. Sin migracion de datos."
+  "notes": "Reporte limitado a clones productivos con evaluaciones. Acceso directo a modulos y retorno al reporte conservando filtros y posicion. Botones distribuidos. Guardar y Finalizado mantienen la pantalla actual. Sin migracion de datos.",
+  "version": "1.2.13",
+  "pub_date": "2026-12-03T20:09:54Z"
 }
