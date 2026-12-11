@@ -1,11 +1,11 @@
 {
+  "pub_date": "2026-12-11T03:22:56Z",
+  "notes": "Mejoras en captura USB Nikon y medicion de hojas: segmentacion, seleccion de area y avisos de calibracion mas claros. Logo personal junto a la version BETA. Sin migracion de evaluaciones.",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/leonmendoza9-cyber/Olivo-app-releases/releases/download/v1.2.14/Banco.de.Germoplasma-INIA_1.2.14_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUckQrUGhBWkJwaFZkbXRlOTVYb2RBRTRpU0puR2J0Q2pndlBnVjZBNHdjcE9IV0lCY3R3WW5WV1MrOGtyWkFzdk9IakdOQ1BjZ0krRklYY25KQVlhUHgyNTFrN1pKclFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzQ2NjQ2CWZpbGU6QmFuY28gZGUgR2VybW9wbGFzbWEtSU5JQV8xLjIuMTRfeDY0LXNldHVwLmV4ZQpwUGNMMzI1eEsvMXdsa0JESS80MzB0dlZQbkJINFRKNmdIQnNkTXBHbUh6QzRGQTlxNGl2U2xYTTAxSGkraUxjRjZ5UndWeDhyYWYxaFlENjl5WHREdz09Cg=="
+      "url": "https://github.com/leonmendoza9-cyber/Olivo-app-releases/releases/download/v1.2.15/Banco.de.Germoplasma-INIA_1.2.15_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUckQrUGhBWkJwaFJua1BLSUFFSTg0azRZU2xkTXZFODJ5YS9Mc29VZFNqS3JEZmV3YVJXWHFsM1RsUVM0N3dhQ0Z5dzRUMWU4YXlpQ1NNc3ZCeWJGNW1LYVpzWExGM1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTU5Mzc2CWZpbGU6QmFuY28gZGUgR2VybW9wbGFzbWEtSU5JQV8xLjIuMTVfeDY0LXNldHVwLmV4ZQpHbDhrSUhMd3hDZHBYenlDK3ZoMWxCSU5PNG1zOGNPamtRMW5pelgwV0VmakdoYWFQa252WDVMUmRtMUFVb0pnQUZST2h5OXRYd09BSHA1UmNLOHBDUT09Cg=="
     }
   },
-  "pub_date": "2026-12-04T01:10:47Z",
-  "notes": "Backup y base externa con aviso de creacion y confirmacion. Regreso desde Cosecha y Pulpa/Carozo sin alertas de guardado; errores impiden salir. Reporte compacto. Sin migracion de datos.",
-  "version": "1.2.14"
+  "version": "1.2.15"
 }
