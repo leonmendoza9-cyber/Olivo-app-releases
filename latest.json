@@ -1,11 +1,11 @@
 {
-  "pub_date": "2026-12-11T03:22:56Z",
-  "notes": "Mejoras en captura USB Nikon y medicion de hojas: segmentacion, seleccion de area y avisos de calibracion mas claros. Logo personal junto a la version BETA. Sin migracion de evaluaciones.",
+  "notes": "Nueva bienvenida de DATA SAPHI y panel principal reorganizado con avance de campaña lateral. Mejoras en la medición fotográfica de hojas y carozos, revisión grupal y presentación de los módulos.",
+  "version": "1.2.16",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/leonmendoza9-cyber/Olivo-app-releases/releases/download/v1.2.15/Banco.de.Germoplasma-INIA_1.2.15_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUckQrUGhBWkJwaFJua1BLSUFFSTg0azRZU2xkTXZFODJ5YS9Mc29VZFNqS3JEZmV3YVJXWHFsM1RsUVM0N3dhQ0Z5dzRUMWU4YXlpQ1NNc3ZCeWJGNW1LYVpzWExGM1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTU5Mzc2CWZpbGU6QmFuY28gZGUgR2VybW9wbGFzbWEtSU5JQV8xLjIuMTVfeDY0LXNldHVwLmV4ZQpHbDhrSUhMd3hDZHBYenlDK3ZoMWxCSU5PNG1zOGNPamtRMW5pelgwV0VmakdoYWFQa252WDVMUmRtMUFVb0pnQUZST2h5OXRYd09BSHA1UmNLOHBDUT09Cg=="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUckQrUGhBWkJwaFh2MDZZTzZDSDlpUUZaeWJZN0pYenhuN2hYdkErSUMrVjVMYmh6dm5kUjFHa1FGRW5iWmVWSk1VR0xIdFhUbGNieTJQVVlkVVhOK3ljbjlKc0JBaUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzU5Nzc2CWZpbGU6QmFuY28gZGUgR2VybW9wbGFzbWEtSU5JQV8xLjIuMTZfeDY0LXNldHVwLmV4ZQpvRHYvNEZwM0RkWFEvQ091Ujc0SVczdm1HYURTMjRWQy8rNndOY2VtYVNtNEJYTEUwK2pOZTlYc2ZsdmVxelJaa2t0cUtDdmFYM0ZjR0pobUNTTjJDQT09Cg==",
+      "url": "https://github.com/leonmendoza9-cyber/Olivo-app-releases/releases/download/v1.2.16/Banco.de.Germoplasma-INIA_1.2.16_x64-setup.exe"
     }
   },
-  "version": "1.2.15"
+  "pub_date": "2026-12-15T18:36:45Z"
 }
