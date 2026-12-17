@@ -1,11 +1,11 @@
 {
-  "notes": "Nueva bienvenida de DATA SAPHI y panel principal reorganizado con avance de campaña lateral. Mejoras en la medición fotográfica de hojas y carozos, revisión grupal y presentación de los módulos.",
-  "version": "1.2.16",
+  "notes": "Nuevo análisis de accesiones promisorias por campañas guardadas, con ranking TOPSIS, gráficos y exportación a Excel y Word. Para ejecutar este análisis se requiere R y sus paquetes en el equipo.",
+  "pub_date": "2026-12-17T04:22:03Z",
+  "version": "1.2.17",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUckQrUGhBWkJwaFh2MDZZTzZDSDlpUUZaeWJZN0pYenhuN2hYdkErSUMrVjVMYmh6dm5kUjFHa1FGRW5iWmVWSk1VR0xIdFhUbGNieTJQVVlkVVhOK3ljbjlKc0JBaUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzU5Nzc2CWZpbGU6QmFuY28gZGUgR2VybW9wbGFzbWEtSU5JQV8xLjIuMTZfeDY0LXNldHVwLmV4ZQpvRHYvNEZwM0RkWFEvQ091Ujc0SVczdm1HYURTMjRWQy8rNndOY2VtYVNtNEJYTEUwK2pOZTlYc2ZsdmVxelJaa2t0cUtDdmFYM0ZjR0pobUNTTjJDQT09Cg==",
-      "url": "https://github.com/leonmendoza9-cyber/Olivo-app-releases/releases/download/v1.2.16/Banco.de.Germoplasma-INIA_1.2.16_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUckQrUGhBWkJwaFZnZ2gzVkFLTDZJUzkvd3hhc0ZIdFBhaDJ5YlNqbER0VitzbzFlbEdQdS9WdDhHcURPL2IxRGRpRHd5TGs4UVdHM1d0WHVSVHRpWUZUUXQ5WSs3bHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDgxMjEyCWZpbGU6QmFuY28gZGUgR2VybW9wbGFzbWEtSU5JQV8xLjIuMTdfeDY0LXNldHVwLmV4ZQpLNnJwT2szS09NQ0U0bUVubUdyYkRBNWtJQ25iQ0hzbTVCSkZ3RzM1Z0ptYThBME94b3FEZlBlcTdoa0VGZ3RBZXZTMWZxaGxYMTNXS1Jnem9LbnhBdz09Cg==",
+      "url": "https://github.com/leonmendoza9-cyber/Olivo-app-releases/releases/download/v1.2.17/Banco.de.Germoplasma-INIA_1.2.17_x64-setup.exe"
     }
-  },
-  "pub_date": "2026-12-15T18:36:45Z"
+  }
 }
