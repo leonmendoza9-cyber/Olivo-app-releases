@@ -1,11 +1,11 @@
 {
-  "notes": "Nuevo análisis de accesiones promisorias por campañas guardadas, con ranking TOPSIS, gráficos y exportación a Excel y Word. Para ejecutar este análisis se requiere R y sus paquetes en el equipo.",
-  "pub_date": "2026-12-17T04:22:03Z",
-  "version": "1.2.17",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUckQrUGhBWkJwaFZnZ2gzVkFLTDZJUzkvd3hhc0ZIdFBhaDJ5YlNqbER0VitzbzFlbEdQdS9WdDhHcURPL2IxRGRpRHd5TGs4UVdHM1d0WHVSVHRpWUZUUXQ5WSs3bHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDgxMjEyCWZpbGU6QmFuY28gZGUgR2VybW9wbGFzbWEtSU5JQV8xLjIuMTdfeDY0LXNldHVwLmV4ZQpLNnJwT2szS09NQ0U0bUVubUdyYkRBNWtJQ25iQ0hzbTVCSkZ3RzM1Z0ptYThBME94b3FEZlBlcTdoa0VGZ3RBZXZTMWZxaGxYMTNXS1Jnem9LbnhBdz09Cg==",
-      "url": "https://github.com/leonmendoza9-cyber/Olivo-app-releases/releases/download/v1.2.17/Banco.de.Germoplasma-INIA_1.2.17_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUckQrUGhBWkJwaFpzUWZ0Nm84Y1o0Um9qQS9CZm9PMUtDZDVKOTlhRk5VUy9RaG8rODk4cGptVTVZQlZmZTFwbnRMWUt3YitrTmtubFY1OWV4NXNEWXhLdU5WbWdjN2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjE2MjIxCWZpbGU6QmFuY28gZGUgR2VybW9wbGFzbWEtSU5JQV8xLjIuMThfeDY0LXNldHVwLmV4ZQpaNUk0WkxrbTZUTGFtWXM4aTcwc2svUlRFV25relZzZXhsdFdrNDR2aEJnbzltcUFYUU1JTVVzSkVaQ0FZU0xYanFEVXNEM3VEUGJUQkxDcWJCM1pBQT09Cg==",
+      "url": "https://github.com/leonmendoza9-cyber/Olivo-app-releases/releases/download/v1.2.18/Banco.de.Germoplasma-INIA_1.2.18_x64-setup.exe"
     }
-  }
+  },
+  "notes": "Acceso directo a la autorización de Google sin seleccionar archivos JSON. Acceso de escritorio Data Saphi con el icono original. Captura conjunta en vista A de los carozos 41 y 42 en las posiciones 1 y 2 de la cartilla de diez. Accesiones promisorias sigue requiriendo R y sus paquetes.",
+  "version": "1.2.18",
+  "pub_date": "2026-12-18T17:51:06Z"
 }
